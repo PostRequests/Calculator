@@ -68,7 +68,6 @@
             label1.Name = "label1";
             label1.Size = new Size(315, 42);
             label1.TabIndex = 0;
-            label1.Text = "1+";
             label1.TextAlign = ContentAlignment.BottomRight;
             // 
             // tBox
@@ -83,7 +82,7 @@
             tBox.ReadOnly = true;
             tBox.Size = new Size(315, 71);
             tBox.TabIndex = 1;
-            tBox.Text = "652 58 232";
+            tBox.Text = "0";
             tBox.TextAlign = HorizontalAlignment.Right;
             // 
             // tableLayoutPanel1
@@ -147,6 +146,7 @@
             button24.TabIndex = 23;
             button24.Text = "=";
             button24.UseVisualStyleBackColor = false;
+            button24.Click += button24_Click;
             // 
             // point
             // 
@@ -162,6 +162,7 @@
             point.TabIndex = 22;
             point.Text = ",";
             point.UseVisualStyleBackColor = false;
+            point.Click += num_Click;
             // 
             // num0
             // 
@@ -193,6 +194,7 @@
             button21.TabIndex = 20;
             button21.Text = "+/-";
             button21.UseVisualStyleBackColor = false;
+            button21.Click += button21_Click;
             // 
             // button20
             // 
@@ -208,6 +210,7 @@
             button20.TabIndex = 19;
             button20.Text = "+";
             button20.UseVisualStyleBackColor = false;
+            button20.Click += button8_Click;
             // 
             // num3
             // 
@@ -223,6 +226,7 @@
             num3.TabIndex = 18;
             num3.Text = "3";
             num3.UseVisualStyleBackColor = false;
+            num3.Click += num_Click;
             // 
             // num2
             // 
@@ -238,6 +242,7 @@
             num2.TabIndex = 17;
             num2.Text = "2";
             num2.UseVisualStyleBackColor = false;
+            num2.Click += num_Click;
             // 
             // num1
             // 
@@ -253,6 +258,7 @@
             num1.TabIndex = 16;
             num1.Text = "1";
             num1.UseVisualStyleBackColor = false;
+            num1.Click += num_Click;
             // 
             // button16
             // 
@@ -268,6 +274,7 @@
             button16.TabIndex = 15;
             button16.Text = "-";
             button16.UseVisualStyleBackColor = false;
+            button16.Click += button8_Click;
             // 
             // num6
             // 
@@ -283,6 +290,7 @@
             num6.TabIndex = 14;
             num6.Text = "6";
             num6.UseVisualStyleBackColor = false;
+            num6.Click += num_Click;
             // 
             // num5
             // 
@@ -298,6 +306,7 @@
             num5.TabIndex = 13;
             num5.Text = "5";
             num5.UseVisualStyleBackColor = false;
+            num5.Click += num_Click;
             // 
             // num4
             // 
@@ -313,6 +322,7 @@
             num4.TabIndex = 12;
             num4.Text = "4";
             num4.UseVisualStyleBackColor = false;
+            num4.Click += num_Click;
             // 
             // button12
             // 
@@ -328,6 +338,7 @@
             button12.TabIndex = 11;
             button12.Text = "x";
             button12.UseVisualStyleBackColor = false;
+            button12.Click += button8_Click;
             // 
             // num9
             // 
@@ -343,6 +354,7 @@
             num9.TabIndex = 10;
             num9.Text = "9";
             num9.UseVisualStyleBackColor = false;
+            num9.Click += num_Click;
             // 
             // num8
             // 
@@ -358,6 +370,7 @@
             num8.TabIndex = 9;
             num8.Text = "8";
             num8.UseVisualStyleBackColor = false;
+            num8.Click += num_Click;
             // 
             // num7
             // 
@@ -373,6 +386,7 @@
             num7.TabIndex = 8;
             num7.Text = "7";
             num7.UseVisualStyleBackColor = false;
+            num7.Click += num_Click;
             // 
             // button8
             // 
@@ -388,6 +402,7 @@
             button8.TabIndex = 7;
             button8.Text = "÷";
             button8.UseVisualStyleBackColor = false;
+            button8.Click += button8_Click;
             // 
             // button7
             // 
@@ -403,6 +418,7 @@
             button7.TabIndex = 6;
             button7.Text = "²√x";
             button7.UseVisualStyleBackColor = false;
+            button7.Click += button7_Click;
             // 
             // button6
             // 
@@ -418,6 +434,7 @@
             button6.TabIndex = 5;
             button6.Text = "x²";
             button6.UseVisualStyleBackColor = false;
+            button6.Click += button6_Click;
             // 
             // button5
             // 
@@ -433,6 +450,7 @@
             button5.TabIndex = 4;
             button5.Text = "1/x";
             button5.UseVisualStyleBackColor = false;
+            button5.Click += button5_Click;
             // 
             // backSpace
             // 
@@ -448,6 +466,7 @@
             backSpace.TabIndex = 3;
             backSpace.Text = "⌫";
             backSpace.UseVisualStyleBackColor = false;
+            backSpace.Click += backSpace_Click;
             // 
             // buttonC
             // 
@@ -463,6 +482,7 @@
             buttonC.TabIndex = 2;
             buttonC.Text = "C";
             buttonC.UseVisualStyleBackColor = false;
+            buttonC.Click += buttonC_Click;
             // 
             // buttonCE
             // 
@@ -478,6 +498,7 @@
             buttonCE.TabIndex = 1;
             buttonCE.Text = "CE";
             buttonCE.UseVisualStyleBackColor = false;
+            buttonCE.Click += buttonCE_Click;
             // 
             // percent
             // 
